@@ -24,6 +24,11 @@ Downloads the file with name passed in the query parameter
 1. Build the code (both client and server).
 2. Install the ImageServer.exe as windows service
 sc create ImageServer binPath= "<path_to_the_executable>"
-3. Run the client and upload some images.
+3. Create two folders with the name Personal and downloaded in the C:\
+or change the path of the folders in server and client code.
+4. Copy the load.xml file from Binaries folder and put that into
+C:\
+5. Run the client and upload some images.
 
+All the hard coded folder names will be changed in next few days.
 Use the above mentioned apis for accessing the data.
