@@ -19,3 +19,11 @@
 2. GET:http://localhost:6060/rest/images?FileName=fileName
 Downloads the file with name passed in the query parameter
 3. POST:http://localhost:6060/rest/images
+
+##### Setup
+1. Build the code (both client and server).
+2. Install the ImageServer.exe as windows service
+sc create ImageServer binPath= "<path_to_the_executable>"
+3. Run the client and upload some images.
+
+Use the above mentioned apis for accessing the data.
